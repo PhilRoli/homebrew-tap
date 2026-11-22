@@ -1,6 +1,6 @@
 cask "serverpulse" do
-  version "1.4.0"
-  sha256 "f28bd45f078352682b908d13c4ad7cef08311a887ef5d3f3414d74f402c180cb"
+  version "1.5.0"
+  sha256 "359e526a0ea600d9a487d3e4398edde56e82bb37763d913333c1fa72de84eac0"
 
   url "https://github.com/PhilRoli/serverpulse/releases/download/v#{version}/ServerPulse-#{version}.app.zip"
   name "ServerPulse"
