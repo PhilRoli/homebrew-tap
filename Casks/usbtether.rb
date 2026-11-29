@@ -1,6 +1,6 @@
 cask "usbtether" do
-  version "0.1.4"
-  sha256 "990e8a6331c2592c8b672f4a6282d0e48ec07cc48c2541648721df1b1b5da8e8"
+  version "0.1.5"
+  sha256 "3c99abf9440a6b0edee60c1745754056996662c30c0dc1b503af752950b45693"
 
   url "https://github.com/PhilRoli/usbtether/releases/download/v#{version}/UsbTether-#{version}.zip"
   name "UsbTether"
