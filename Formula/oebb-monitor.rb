@@ -1,25 +1,25 @@
 class OebbMonitor < Formula
   desc "Terminal UI for live ÖBB departure and arrival data"
   homepage "https://github.com/PhilRoli/oebb-monitor"
-  version "0.3.6"
+  version "0.3.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/PhilRoli/oebb-monitor/releases/download/v0.3.6/oebb-monitor-aarch64-apple-darwin.tar.gz"
-      sha256 "4de50c086d12dac8e0caea362f840506b685327b6d10ce82c3331a4127b50097"
+      url "https://github.com/PhilRoli/oebb-monitor/releases/download/v0.3.7/oebb-monitor-aarch64-apple-darwin.tar.gz"
+      sha256 "851c7814bdc3448b65f90b8b0ffe1b3d8fa26e585e34e0a81db0399982d1f8af"
     end
 
     on_intel do
-      url "https://github.com/PhilRoli/oebb-monitor/releases/download/v0.3.6/oebb-monitor-x86_64-apple-darwin.tar.gz"
-      sha256 "87255916e0334c945e1c81170ab4c2131fc9cbda96b09376c5df4c461d7410cc"
+      url "https://github.com/PhilRoli/oebb-monitor/releases/download/v0.3.7/oebb-monitor-x86_64-apple-darwin.tar.gz"
+      sha256 "3f1b658e2f57d9f13cdb6df5c13c2836f095f042c0641e4d9d42e9752e0df85c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/PhilRoli/oebb-monitor/releases/download/v0.3.6/oebb-monitor-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b65f569413440d0850ecc054155396bf160c09607b64793a82eb064a06fe7e3a"
+      url "https://github.com/PhilRoli/oebb-monitor/releases/download/v0.3.7/oebb-monitor-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f929138ead6b5eb1c99462d36226f3e1873efc15a9834b3d899936d4763eab17"
     end
   end
 
