@@ -1,6 +1,6 @@
 cask "naspulse" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.0"
+  sha256 "539a5f93978ded71a419b92aacd177c551113b548c6444278b5c70e986eda745"
 
   url "https://github.com/PhilRoli/naspulse/releases/download/v#{version}/NASPulse-#{version}.app.zip"
   name "NASPulse"
