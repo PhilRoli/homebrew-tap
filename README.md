@@ -64,6 +64,14 @@ Menu bar app that shows whether you're online and which connection you use.
 brew install --cask internetcheck
 ```
 
+### <img src="https://raw.githubusercontent.com/PhilRoli/naspulse/main/Packaging/icon.png" width="32" height="32" align="absmiddle" alt=""> [NASPulse](https://github.com/PhilRoli/naspulse)
+
+Menu bar app that shows and automatically remounts your NAS shares.
+
+```bash
+brew install --cask naspulse
+```
+
 ### <img src="https://raw.githubusercontent.com/PhilRoli/songpulse/main/Packaging/icon.png" width="32" height="32" align="absmiddle" alt=""> [SongPulse](https://github.com/PhilRoli/songpulse)
 
 Menu bar app to see your current Spotify song.
@@ -98,6 +106,7 @@ brew upgrade --cask claudeusage
 brew upgrade --cask serverpulse
 brew upgrade --cask runpulse
 brew upgrade --cask internetcheck
+brew upgrade --cask naspulse
 brew upgrade --cask claudepulse
 brew upgrade --cask songpulse
 brew upgrade --cask weather
