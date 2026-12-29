@@ -1,6 +1,6 @@
 cask "traintracker" do
-  version "1.7.0"
-  sha256 "2db6d2bbbdb8f08d93f9bb819139a1686c93831342230c2a0851f26a4cc04ffa"
+  version "1.7.1"
+  sha256 "2a775bdca9d3b9cbd040ffc4431165dc8c836f1605970959cd86ca4cbeb5c1f6"
 
   url "https://github.com/PhilRoli/traintracker/releases/download/v#{version}/TrainTracker-#{version}.app.zip"
   name "TrainTracker"
